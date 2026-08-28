@@ -16,4 +16,4 @@ Desenvolvedor de Software com 4 anos de experiência acadêmica e prática, foca
 * **Ferramentas:** Git, GitHub, Android Studio, VS Code
 
 ---
-*Criado por [Douglas Sousa de Oliveira](https://github.1lib.sk/douglas2990) | [douglas2990@hotmail.com](mailto:douglas2990@hotmail.com)*
+*Criado por [Douglas Sousa de Oliveira](https://github.com/douglas2990) | [douglas2990@hotmail.com](mailto:douglas2990@hotmail.com)*
